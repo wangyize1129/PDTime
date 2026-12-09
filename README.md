@@ -1,7 +1,5 @@
 # PDTime
 
-**PDTime** is a multimodal framework for three-class classification on the Parkinson's Disease Smartwatch (PADS) dataset. It combines wearable movement signals and 30 binary non-motor symptom responses. The movement branch uses a LoRA-adapted MOMENT encoder and signal-amplitude features. A sparse mixture-of-experts module fuses movement and questionnaire features. A masked questionnaire reconstruction objective provides additional supervision during training.
-
 ## Setup
 
 Install Python 3.10 or later and [Git LFS](https://git-lfs.com/). The model weights are stored through Git LFS.
